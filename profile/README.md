@@ -6,5 +6,11 @@
   </picture>
 </p>
 
-# PharmacyXchange
-We do good work
+
+# Welcome to PharmacyXchange
+We are ambitious, and we are revolutionizing how Pharmacists work.
+
+
+## Are you a pharmacist? Assistant? Tech? Owner? 
+
+Contact us contact@pharmacyxchange.ca
