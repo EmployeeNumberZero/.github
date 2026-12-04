@@ -6,11 +6,9 @@
   </picture>
 </p>
 
-
-# Welcome to PharmacyXchange
-We are ambitious, and we are revolutionizing how Pharmacists work.
+**We are ambitious, and we are revolutionizing how Pharmacists work.**
 
 
 ## Are you a pharmacist? Assistant? Tech? Owner? 
 
-Contact us contact@pharmacyxchange.ca
+Reach out contact@pharmacyxchange.ca
